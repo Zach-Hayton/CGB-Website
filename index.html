@@ -10,9 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/site-refresh.css">
   <link rel="icon" type="image/png" href="assets/images/cgb-logo.png">
 </head>
-<body>
+<body class="site-refresh home-page">
 
 <!-- Navigation -->
 <nav class="navbar" id="navbar">
@@ -34,209 +35,76 @@
   </div>
 </nav>
 
+<main>
 <!-- Hero Section -->
-<section class="hero">
-  <div class="hero-background" id="heroBackground"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <div class="container">
-      <h1 class="hero-title">The Consulting Group</h1>
-      <h2 class="hero-subtitle">at Baylor University</h2>
-      <p class="hero-tagline">Developing Tomorrow's Business Leaders</p>
-      <p class="hero-description">A premier student-led consulting organization delivering strategic solutions while equipping members with the skills to succeed in competitive business environments.</p>
-      <div class="hero-actions">
-        <a href="applications.html" class="btn btn-primary">Join Our Team</a>
-        <a href="#about" class="btn btn-outline">Learn More</a>
+<section class="home-intro">
+  <div class="container home-intro-grid">
+    <div>
+      <h1>The Consulting Group<br>at Baylor</h1>
+      <p>Student consultants at Baylor University help businesses and nonprofits answer strategic and operational questions.</p>
+      <div class="home-actions">
+        <a href="projects.html" class="btn btn-primary">View client projects</a>
+        <a href="applications.html" class="text-link">Apply to CGB <span aria-hidden="true">→</span></a>
       </div>
     </div>
-  </div>
-  <div class="hero-indicators" id="heroIndicators">
-    <span></span><span></span>
+    <img src="assets/images/foster-exterior.png" alt="Paul L. Foster Campus for Business and Innovation at Baylor University" fetchpriority="high">
   </div>
 </section>
 
-<!-- Stats Section -->
-<section class="stats-section">
-  <div class="container">
-    <div class="stats-grid">
-      <div class="stat-item fade-up stagger-1">
-        <div class="stat-number" data-target="100" data-suffix="+">0</div>
-        <div class="stat-label">Active Members</div>
-      </div>
-      <div class="stat-item fade-up stagger-2">
-        <div class="stat-number" data-target="18" data-suffix="+">0</div>
-        <div class="stat-label">Projects Completed</div>
-      </div>
-      <div class="stat-item fade-up stagger-3">
-        <div class="stat-number" data-target="200" data-suffix="+">0</div>
-        <div class="stat-label">Alumni</div>
-      </div>
-      <div class="stat-item fade-up stagger-4">
-        <div class="stat-number" data-target="10" data-suffix="+">0</div>
-        <div class="stat-label">Years of Excellence</div>
-      </div>
+<section id="about" class="section home-about">
+  <div class="container home-about-grid">
+    <div>
+      <h2>What we do</h2>
+      <p>We staff student teams on client engagements, prepare members for consulting recruiting, and connect them with alumni and practicing consultants.</p>
+      <a href="team.html" class="text-link">Meet the executive team <span aria-hidden="true">→</span></a>
     </div>
+    <dl class="home-programs">
+      <div>
+        <dt>Client engagements</dt>
+        <dd>Research client questions, analyze the evidence, and present recommendations.</dd>
+      </div>
+      <div>
+        <dt>Professional development</dt>
+        <dd>Practice case interviews, prepare for behavioral interviews, and get feedback on your résumé.</dd>
+      </div>
+      <div>
+        <dt>Industry connections</dt>
+        <dd>Meet consultants and alumni through firm visits, panels, and networking events.</dd>
+      </div>
+    </dl>
   </div>
 </section>
 
-<!-- Alumni Logo Carousel -->
-<section class="logo-carousel-section">
+<section class="employer-section" aria-labelledby="employers-heading">
   <div class="container">
-    <p class="carousel-label">Where Our Alumni Work</p>
-    <div class="logo-carousel-track">
-      <div class="logo-carousel-inner">
-        <img src="assets/images/companies/accenture.png" alt="Accenture">
-        <img src="assets/images/companies/alvarez-marsal.png" alt="Alvarez & Marsal">
-        <img src="assets/images/companies/bain.png" alt="Bain & Company">
-        <img src="assets/images/companies/bcg.png" alt="BCG">
-        <img src="assets/images/companies/capco.png" alt="Capco">
-        <img src="assets/images/companies/capitalone.png" alt="Capital One">
-        <img src="assets/images/companies/cognizant.png" alt="Cognizant">
-        <img src="assets/images/companies/credera.png" alt="Credera">
-        <img src="assets/images/companies/deloitte.png" alt="Deloitte">
-        <img src="assets/images/companies/kpmg.png" alt="KPMG">
-        <img src="assets/images/companies/lek.png" alt="L.E.K. Consulting">
-        <img src="assets/images/companies/oliverwyman.png" alt="Oliver Wyman">
-        <img src="assets/images/companies/protiviti.png" alt="Protiviti">
-        <img src="assets/images/companies/pwc.png" alt="PwC">
-        <img src="assets/images/companies/sendero.png" alt="Sendero">
-        <!-- Duplicate for seamless loop -->
-        <img src="assets/images/companies/accenture.png" alt="Accenture">
-        <img src="assets/images/companies/alvarez-marsal.png" alt="Alvarez & Marsal">
-        <img src="assets/images/companies/bain.png" alt="Bain & Company">
-        <img src="assets/images/companies/bcg.png" alt="BCG">
-        <img src="assets/images/companies/capco.png" alt="Capco">
-        <img src="assets/images/companies/capitalone.png" alt="Capital One">
-        <img src="assets/images/companies/cognizant.png" alt="Cognizant">
-        <img src="assets/images/companies/credera.png" alt="Credera">
-        <img src="assets/images/companies/deloitte.png" alt="Deloitte">
-        <img src="assets/images/companies/kpmg.png" alt="KPMG">
-        <img src="assets/images/companies/lek.png" alt="L.E.K. Consulting">
-        <img src="assets/images/companies/oliverwyman.png" alt="Oliver Wyman">
-        <img src="assets/images/companies/protiviti.png" alt="Protiviti">
-        <img src="assets/images/companies/pwc.png" alt="PwC">
-        <img src="assets/images/companies/sendero.png" alt="Sendero">
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- About Section -->
-<section id="about" class="section">
-  <div class="container">
-    <div class="mission-grid">
-      <div class="mission-content fade-up">
-        <span class="section-label">About CGB</span>
-        <h2 class="section-title">Bridging Classroom Knowledge with Real-World Impact</h2>
-        <p class="lead">The Consulting Group at Baylor is a premier student-led consulting organization that provides hands-on consulting experience while delivering valuable solutions to organizations across Texas.</p>
-        <p>Our members gain practical experience in strategic analysis, problem-solving, and client management while developing the professional skills needed to excel in consulting, finance, and business leadership roles.</p>
-        <div class="mission-features">
-          <div class="feature-item">
-            <i class="fas fa-graduation-cap"></i>
-            <div>
-              <h4>Professional Development</h4>
-              <p>Comprehensive training in case interviews, frameworks, and consulting methodologies</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <i class="fas fa-briefcase"></i>
-            <div>
-              <h4>Real Client Projects</h4>
-              <p>Work on meaningful engagements with businesses and nonprofits</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <i class="fas fa-users"></i>
-            <div>
-              <h4>Strong Network</h4>
-              <p>Connect with alumni in top consulting firms and Fortune 500 companies</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="mission-media fade-up stagger-2">
-        <div class="image-card">
-          <img src="assets/images/exec-group.jpg" alt="CGB 2026 Exec">
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- What We Do - 4 Tiles -->
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-header centered fade-up">
-      <span class="section-label">What We Do</span>
-      <h2 class="section-title">Our Core Pillars</h2>
-      <p class="section-description">We develop future business leaders through hands-on experience and structured professional development.</p>
-    </div>
-    <div class="projects-grid" style="margin-top:40px;">
-      <!-- Engagements -->
-      <a href="projects.html" class="project-card fade-up stagger-1" style="text-decoration:none;">
-        <div class="project-image">
-          <img src="assets/images/group-meeting.png" alt="Client Engagements">
-        </div>
-        <div class="project-content">
-          <h3>Engagements</h3>
-          <p>Work on real consulting projects with local businesses, nonprofits, and social enterprises. Gain hands-on experience delivering strategic recommendations.</p>
-          <div class="project-tags">
-            <span class="project-tag">View Projects <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </div>
-      </a>
-      <!-- Professional Development -->
-      <a href="resources.html" class="project-card fade-up stagger-2" style="text-decoration:none;">
-        <div class="project-image">
-          <img src="assets/images/speaker-event.png" alt="Professional Development">
-        </div>
-        <div class="project-content">
-          <h3>Professional Development</h3>
-          <p>Resume workshops, behavioral interview prep, and career resources to help you stand out in recruiting and land top opportunities.</p>
-          <div class="project-tags">
-            <span class="project-tag">View Resources <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </div>
-      </a>
-      <!-- Networking -->
-      <div class="project-card fade-up stagger-3">
-        <div class="project-image">
-          <img src="assets/images/group-professional.png" alt="Networking Events">
-        </div>
-        <div class="project-content">
-          <h3>Networking</h3>
-          <p>Company info sessions, office visits, and alumni panels connecting you directly with professionals at top consulting firms and corporations.</p>
-          <div class="project-tags">
-            <span class="project-tag">Firm Events</span>
-            <span class="project-tag">Alumni Network</span>
-          </div>
-        </div>
-      </div>
-      <!-- Casing Sessions -->
-      <div class="project-card fade-up stagger-4">
-        <div class="project-image">
-          <img src="assets/images/case-practice.png" alt="Casing Sessions">
-        </div>
-        <div class="project-content">
-          <h3>Casing Sessions</h3>
-          <p>Weekly case interview practice with peers and structured feedback. Master frameworks, mental math, and problem-solving under pressure.</p>
-          <div class="project-tags">
-            <span class="project-tag">Case Prep</span>
-            <span class="project-tag">Mock Interviews</span>
-          </div>
-        </div>
-      </div>
-    </div>
+    <h2 id="employers-heading">Where our alumni work</h2>
+    <ul class="employer-list">
+      <li><img src="assets/images/companies/accenture.png" alt="Accenture" loading="lazy"></li>
+      <li><img src="assets/images/companies/alvarez-marsal.png" alt="Alvarez & Marsal" loading="lazy"></li>
+      <li><img src="assets/images/companies/bain.png" alt="Bain & Company" loading="lazy"></li>
+      <li><img src="assets/images/companies/bcg.png" alt="BCG" loading="lazy"></li>
+      <li><img src="assets/images/companies/capco.png" alt="Capco" loading="lazy"></li>
+      <li><img src="assets/images/companies/capitalone.png" alt="Capital One" loading="lazy"></li>
+      <li><img src="assets/images/companies/cognizant.png" alt="Cognizant" loading="lazy"></li>
+      <li><img src="assets/images/companies/credera.png" alt="Credera" loading="lazy"></li>
+      <li><img src="assets/images/companies/deloitte.png" alt="Deloitte" loading="lazy"></li>
+      <li><img src="assets/images/companies/kpmg.png" alt="KPMG" loading="lazy"></li>
+      <li><img src="assets/images/companies/lek.png" alt="L.E.K. Consulting" loading="lazy"></li>
+      <li><img src="assets/images/companies/oliverwyman.png" alt="Oliver Wyman" loading="lazy"></li>
+      <li><img src="assets/images/companies/protiviti.png" alt="Protiviti" loading="lazy"></li>
+      <li><img src="assets/images/companies/pwc.png" alt="PwC" loading="lazy"></li>
+      <li><img src="assets/images/companies/sendero.png" alt="Sendero" loading="lazy"></li>
+    </ul>
   </div>
 </section>
 
 <!-- Testimonials -->
 <section class="section testimonials-section">
   <div class="container">
-    <div class="section-header centered fade-up">
+    <div class="section-header centered">
       <h2 class="section-title">Testimonials</h2>
     </div>
-    <div class="testimonials-slider fade-up">
+    <div class="testimonials-slider">
       <div class="testimonial-slides" id="testimonialSlides">
         <!-- Slide 1 - Drue Powers -->
         <div class="testimonial-slide active">
@@ -297,52 +165,19 @@
   </div>
 </section>
 
-<!-- CTA Section -->
-<section class="section">
+<section id="contact" class="section home-contact">
   <div class="container">
-    <div class="cta-box fade-up">
-      <h2>Ready to Launch Your Consulting Career?</h2>
-      <p>Join The Consulting Group at Baylor and gain the skills, experience, and network to succeed in top consulting firms and beyond.</p>
-      <a href="applications.html" class="btn btn-gold">Apply Now <i class="fas fa-arrow-right" style="margin-left:6px;"></i></a>
-    </div>
-  </div>
-</section>
-
-<!-- Contact Section -->
-<section id="contact" class="section contact-section">
-  <div class="container">
-    <div class="contact-wrapper fade-up">
-      <span class="section-label">Get in Touch</span>
-      <h2 class="section-title">Let's Connect</h2>
-      <p>Interested in partnering with us, sponsoring our organization, or learning more about The Consulting Group at Baylor?</p>
-
-      <a href="mailto:cgb@baylor.edu" class="email-cta">
-        <i class="fas fa-envelope"></i>
-        <div class="email-text">
-          <span class="email-label">Email us at</span>
-          <span class="email-address">cgb@baylor.edu</span>
-        </div>
-      </a>
-
-      <div class="contact-details">
-        <div class="contact-item">
-          <i class="fas fa-map-marker-alt"></i>
-          <div>
-            <h4>Location</h4>
-            <p>Paul L. Foster Campus, Baylor University</p>
-          </div>
-        </div>
-        <div class="contact-item">
-          <i class="fab fa-linkedin"></i>
-          <div>
-            <h4>Follow Us</h4>
-            <p><a href="https://www.linkedin.com/company/the-consulting-group-at-baylor" target="_blank" style="color:var(--green-700);font-weight:600;">LinkedIn</a></p>
-          </div>
-        </div>
+    <div class="simple-cta">
+      <div>
+        <h2>Get in touch</h2>
+        <p>Paul L. Foster Campus, Baylor University</p>
       </div>
+      <a href="mailto:cgb@baylor.edu" class="text-link">cgb@baylor.edu</a>
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- Footer -->
 <footer class="footer">

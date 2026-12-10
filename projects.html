@@ -10,9 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/site-refresh.css">
   <link rel="icon" type="image/png" href="assets/images/cgb-logo.png">
 </head>
-<body>
+<body class="site-refresh engagements-page">
 
 <!-- Navigation -->
 <nav class="navbar" id="navbar">
@@ -23,7 +24,7 @@
       <ul class="nav-menu" id="navMenu">
         <li><a href="index.html#about">About</a></li>
         <li><a href="team.html">Team</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="impact.html">IMPACT</a></li>
         <li><a href="applications.html" class="nav-cta">Apply</a></li>
@@ -32,151 +33,172 @@
   </div>
 </nav>
 
-<!-- Hero -->
-<section class="hero projects-hero">
-  <div class="hero-background" style="background-image:url('assets/images/case-practice.png');"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
+<main>
+  <header class="page-heading">
     <div class="container">
-      <h1 class="hero-title">Our Projects</h1>
-      <p class="hero-description">Delivering strategic solutions and measurable impact for organizations across Texas.</p>
+      <h1>Client Projects</h1>
+      <p>Selected engagements by Baylor student consultants.</p>
     </div>
-  </div>
-</section>
-
-<!-- Project Metrics -->
-<section class="section swoosh-section">
-  <div class="swoosh-bg"></div>
-  <div class="container">
-    <div class="project-page-metrics fade-up">
-      <div class="project-page-metric">
-        <div class="metric-num">18+</div>
-        <p>Projects Completed</p>
-      </div>
-      <div class="project-page-metric">
-        <div class="metric-num">100+</div>
-        <p>Student Consultants Engaged</p>
-      </div>
-      <div class="project-page-metric">
-        <div class="metric-num">200+</div>
-        <p>Alumni Network</p>
-      </div>
-      <div class="project-page-metric">
-        <div class="metric-num">10+</div>
-        <p>Years of Excellence</p>
-      </div>
-    </div>
-
-    <!-- Connect With Us -->
-    <div class="cta-box fade-up" style="margin-bottom:60px;">
-      <h2>Interested in Working With Us?</h2>
-      <p>We partner with businesses, nonprofits, and social enterprises to deliver strategic consulting solutions. Let's discuss how we can help your organization.</p>
-      <a href="mailto:cgb@baylor.edu?subject=Project%20Inquiry" class="btn btn-gold">Start a Conversation <i class="fas fa-arrow-right" style="margin-left:6px;"></i></a>
-    </div>
-
-    <div class="section-header centered fade-up">
-      <span class="section-label">Portfolio</span>
-      <h2 class="section-title">Featured Engagements</h2>
-      <p class="section-description">Explore a selection of our consulting projects. Click to expand for details.</p>
-    </div>
-
-    <!-- Project 1: Franworth -->
-    <div class="project-detail-card fade-up" onclick="this.classList.toggle('expanded')">
-      <div class="project-header">
-        <div class="project-header-left">
-          <h3>Franchise Candidate Sourcing Strategy</h3>
-          <p class="project-client">Franworth | Spring 2024</p>
-          <div class="project-tags">
-            <span class="project-tag">Market Analysis</span>
-            <span class="project-tag">Candidate Sourcing</span>
-            <span class="project-tag">Growth Strategy</span>
-          </div>
-        </div>
-        <i class="fas fa-chevron-down project-chevron"></i>
-      </div>
-      <div class="project-body">
-        <div class="project-body-content">
-          <div class="project-body-left">
-            <p>Baylor Consulting Group partnered with Franworth, a former growth private equity platform focused on expanding franchise ownership, to identify where the company could find high-potential future franchise operators and how to effectively reach them. Franworth's model centered on helping qualified individuals become franchise owners by providing upfront capital, brand options, and ongoing operational support.</p>
-            <p>The engagement focused on building a repeatable candidate sourcing and outreach playbook that Franworth could use to identify, approach, and evaluate potential franchise owners across priority markets. The team presented final recommendations to Franworth leadership, including the project timeline, target candidate pools, market analysis, and recommended locations for outreach.</p>
-            <h4>Key Areas of Work</h4>
-            <ul class="project-outcomes">
-              <li><strong>Market sizing and candidate analysis:</strong> Evaluated potential markets for franchise expansion, focusing on locations with strong pools of qualified candidates.</li>
-              <li><strong>Target candidate pool identification:</strong> Focused on veterans and former or current college athletes based on discipline, leadership, resilience, and process orientation.</li>
-              <li><strong>Priority location recommendations:</strong> Recommended geographic areas and institutions for sourcing franchisee candidates, including veteran-heavy markets and universities with strong student-athlete populations.</li>
-              <li><strong>Outreach and relationship-building playbook:</strong> Built a repeatable process for identifying candidates and initiating outreach via email, LinkedIn, webinars, and institutional partnerships.</li>
-              <li><strong>Engagement strategy for potential owners:</strong> Designed practical engagement methods including veteran recruitment events, athlete-focused presentations, and personalized follow-up sequences.</li>
-              <li><strong>Candidate screening process:</strong> Recommended a structured screening model using video interviews, behavioral evaluation, and second-round fit assessments.</li>
-            </ul>
-          </div>
-          <div class="project-body-right">
-            <div class="body-logo franworth-logo">
-              <img src="assets/images/franworth-logo.png" alt="Franworth">
+  </header>
+  <section class="container engagement-section" aria-label="Selected engagements">
+    <ul class="engagement-list">
+        <li>
+          <details class="engagement">
+            <summary>
+              <span class="engagement-media">
+                <img src="https://kanebridgenews.sg/application/assets/2024/04/im-950114_1280.jpg" alt="Packing stations in an Amazon fulfillment center" loading="lazy" referrerpolicy="no-referrer">
+              </span>
+              <span class="engagement-labels">
+                <strong class="engagement-client">Amazon</strong>
+                <span class="engagement-title">Warehouse Staffing and Productivity</span>
+              </span>
+              <span class="engagement-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="engagement-description">
+              <p>For Amazon’s fulfillment operations, the project scope covers staffing needs on the warehouse floor, worker productivity, and bottlenecks that can limit efficiency.</p>
+            <a class="engagement-credit" href="https://kanebridgenews.sg/inside-amazons-secret-operation-to-gather-intel-on-rivals/" target="_blank" rel="noopener noreferrer">Photo · Kanebridge News</a>
             </div>
-            <hr class="body-right-divider">
-            <img src="assets/images/tristan-demotica.jpg" alt="Tristan Demotica" class="project-leader-photo">
-            <div>
-              <div class="project-leader-name">Tristan Demotica</div>
-              <div class="project-leader-role">Project Lead</div>
+          </details>
+        </li>
+        <li>
+          <details class="engagement">
+            <summary>
+              <span class="engagement-media engagement-logo">
+                <img src="assets/images/companies/bcg.png" alt="" loading="lazy">
+              </span>
+              <span class="engagement-labels">
+                <strong class="engagement-client">Boston Consulting Group (BCG)</strong>
+                <span class="engagement-title">Marketing and Analytics Strategy</span>
+              </span>
+              <span class="engagement-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="engagement-description">
+              <p>Working with Boston Consulting Group, the team used engagement data to assess marketing performance and identify opportunities to improve outreach.</p>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Project 2: VeChain -->
-    <div class="project-detail-card fade-up" onclick="this.classList.toggle('expanded')">
-      <div class="project-header">
-        <div class="project-header-left">
-          <h3>Youth Marketing and Analytics Strategy</h3>
-          <p class="project-client">VeChain | Fall 2025</p>
-          <div class="project-tags">
-            <span class="project-tag">Marketing Strategy</span>
-            <span class="project-tag">Data Analysis</span>
-            <span class="project-tag">Sustainability</span>
-          </div>
-        </div>
-        <i class="fas fa-chevron-down project-chevron"></i>
-      </div>
-      <div class="project-body">
-        <div class="project-body-content">
-          <div class="project-body-left">
-            <p>Baylor Consulting Group partnered with VeChain on a strategic marketing and analytics engagement focused on helping VeBetter, a VeChain ecosystem initiative centered on sustainability, better understand and reach a younger audience. Working alongside the Boston Consulting Group, the team analyzed download and user engagement data, developed a Baylor-focused marketing campaign, and built a practical growth playbook to support VeBetter's broader youth adoption strategy.</p>
-            <p>The engagement focused on identifying how sustainability-driven digital products can resonate with college students and younger consumers, while staying aligned with VeBetter's mission of encouraging real-world sustainable behavior.</p>
-            <h4>Key Areas of Work</h4>
-            <ul class="project-outcomes">
-              <li><strong>Download and engagement data analysis:</strong> Reviewed app download trends and user data to understand adoption patterns and opportunities to improve traction among younger users.</li>
-              <li><strong>Baylor marketing campaign test:</strong> Designed and tested a campus-focused marketing campaign to evaluate messaging, channels, and creative approaches that drive student awareness.</li>
-              <li><strong>Youth audience strategy:</strong> Developed insights on positioning VeBetter to Gen Z users by connecting sustainability, incentives, and everyday behavior change.</li>
-              <li><strong>Partnership recommendations:</strong> Identified potential partnership opportunities with universities, student organizations, and sustainability groups to expand VeBetter's reach.</li>
-              <li><strong>Marketing playbook and materials:</strong> Delivered a full strategic playbook including campaign recommendations, advertising materials, and implementation steps for future growth efforts.</li>
-            </ul>
-          </div>
-          <div class="project-body-right">
-            <div class="body-logo vechain-logo">
-              <img src="assets/images/Vechain_Logo.jpg" alt="VeChain">
+          </details>
+        </li>
+        <li>
+          <details class="engagement">
+            <summary>
+              <span class="engagement-media">
+                <img src="https://assets.simon.com/propertyimages/141/miami-international-mall-13.jpg" alt="Earthbound Trading Company storefront" loading="lazy" referrerpolicy="no-referrer">
+              </span>
+              <span class="engagement-labels">
+                <strong class="engagement-client">Earthbound Trading Company</strong>
+                <span class="engagement-title">Store Performance Review</span>
+              </span>
+              <span class="engagement-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="engagement-description">
+              <p>The team examined underperforming stores at the specialty retailer, identified drivers of weak performance, and used those findings to inform the flagship site criteria.</p>
+            <a class="engagement-credit" href="https://www.simon.com/mall/miami-international-mall/about" target="_blank" rel="noopener noreferrer">Photo · Simon Property Group</a>
             </div>
-            <hr class="body-right-divider">
-            <img src="assets/images/makenna-donohoe.jpg" alt="Makenna Donohoe" class="project-leader-photo">
-            <div>
-              <div class="project-leader-name">Makenna Donohoe</div>
-              <div class="project-leader-role">Project Lead</div>
+          </details>
+        </li>
+        <li>
+          <details class="engagement">
+            <summary>
+              <span class="engagement-media">
+                <img src="https://assets.simon.com/propertyimages/141/miami-international-mall-13.jpg" alt="Earthbound Trading Company storefront" loading="lazy" referrerpolicy="no-referrer">
+              </span>
+              <span class="engagement-labels">
+                <strong class="engagement-client">Earthbound Trading Company</strong>
+                <span class="engagement-title">Flagship Store Site Selection</span>
+              </span>
+              <span class="engagement-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="engagement-description">
+              <p>The team evaluated cities and potential sites for the retailer’s next flagship boutique, comparing foot traffic, street visibility, and store square footage.</p>
+            <a class="engagement-credit" href="https://www.simon.com/mall/miami-international-mall/about" target="_blank" rel="noopener noreferrer">Photo · Simon Property Group</a>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+          </details>
+        </li>
+        <li>
+          <details class="engagement">
+            <summary>
+              <span class="engagement-media">
+                <img src="https://tipton-associates.com/wp-content/uploads/elementor/thumbs/PenlandHall_Img2-reemmkp7gq9i2iv4iri2wbm3brs01idrzsioj5nl5o.jpg" alt="Interior of Baylor University’s Penland dining hall" loading="lazy" referrerpolicy="no-referrer">
+              </span>
+              <span class="engagement-labels">
+                <strong class="engagement-client">Baylor Eats</strong>
+                <span class="engagement-title">Campus Dining Preferences</span>
+              </span>
+              <span class="engagement-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="engagement-description">
+              <p>The team analyzed where and when Baylor students eat on and off campus and turned those preferences into recommendations for new dining concepts, retail locations, and hours.</p>
+            <a class="engagement-credit" href="https://tipton-associates.com/our_work/penland-hall-baylor-university/" target="_blank" rel="noopener noreferrer">Photo · Tipton Associates</a>
+            </div>
+          </details>
+        </li>
+        <li>
+          <details class="engagement">
+            <summary>
+              <span class="engagement-media">
+                <img src="https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/300dpi/kesa/d4809-1.jpg" alt="Almond orchard in bloom in California" loading="lazy" referrerpolicy="no-referrer">
+              </span>
+              <span class="engagement-labels">
+                <strong class="engagement-client">Ag Partners</strong>
+                <span class="engagement-title">Almond Investment Outlook</span>
+              </span>
+              <span class="engagement-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="engagement-description">
+              <p>The team researched U.S. and global almond markets and projected whether almond production could be a viable investment for foreign investors.</p>
+            <a class="engagement-credit" href="https://www.ars.usda.gov/oc/images/photos/jan22/d4809-1/" target="_blank" rel="noopener noreferrer">Photo · Dennise Jenkins, USDA Agricultural Research Service</a>
+            </div>
+          </details>
+        </li>
+        <li>
+          <details class="engagement">
+            <summary>
+              <span class="engagement-media engagement-logo">
+                <img src="assets/images/Vechain_Logo.jpg" alt="" loading="lazy">
+              </span>
+              <span class="engagement-labels">
+                <strong class="engagement-client">VeChain</strong>
+                <span class="engagement-title">Youth Marketing Strategy</span>
+              <span class="engagement-lead">Project lead · Makenna Donohoe</span>
+              </span>
+              <span class="engagement-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="engagement-description">
+              <p>For VeChain’s VeBetter initiative, the team developed outreach and campaign recommendations to reach college students and other younger audiences.</p>
+            </div>
+          </details>
+        </li>
+        <li>
+          <details class="engagement">
+            <summary>
+              <span class="engagement-media engagement-logo">
+                <img src="assets/images/franworth-logo.png" alt="" loading="lazy">
+              </span>
+              <span class="engagement-labels">
+                <strong class="engagement-client">Franworth</strong>
+                <span class="engagement-title">Franchise Candidate Sourcing</span>
+              <span class="engagement-lead">Project lead · Tristan Demotica</span>
+              </span>
+              <span class="engagement-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="engagement-description">
+              <p>The team helped the franchise growth company identify promising markets and build an outreach playbook for recruiting prospective franchise owners.</p>
+            </div>
+          </details>
+        </li>
+    </ul>
+    <aside class="simple-cta">
+      <h2>Work with CGB</h2>
+      <a href="mailto:cgb@baylor.edu?subject=Project%20Inquiry" class="text-link">Tell us about your project <span aria-hidden="true">→</span></a>
+    </aside>
+  </section>
 
 <!-- Client Testimonials Section -->
 <section class="section testimonials-section">
   <div class="container">
-    <div class="section-header centered fade-up">
-      <span class="section-label">Client Testimonials</span>
+    <div class="section-header centered">
       <h2 class="section-title">What Our Partners Say</h2>
     </div>
-    <div class="testimonials-slider fade-up">
+    <div class="testimonials-slider">
       <div class="testimonial-slides" id="clientTestimonialSlides">
         <!-- Slide 1 - Polyguard -->
         <div class="testimonial-slide active">
@@ -218,6 +240,8 @@
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- Footer -->
 <footer class="footer">
