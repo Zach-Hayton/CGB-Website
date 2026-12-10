@@ -20,6 +20,10 @@
   padding: 32px 0 56px;
 }
 
+.client-portfolio .cta-box {
+  margin-top: 40px;
+}
+
 .client-grid {
   list-style: none;
   display: grid;
@@ -84,6 +88,14 @@
 /* The original Franworth artwork has a light gray matte. */
 .client-mark--franworth img {
   filter: brightness(1.11);
+}
+
+.client-affiliation {
+  display: block;
+  margin-top: 2px;
+  color: var(--gray-600);
+  font-size: .8rem;
+  font-weight: 400;
 }
 
 .client-tile--text .client-name {
