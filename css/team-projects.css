@@ -70,8 +70,7 @@
   line-height: 1.4;
 }
 
-.portfolio-lead,
-.portfolio-credit {
+.portfolio-lead {
   color: var(--gray-600);
   font-size: .8rem;
 }
@@ -85,12 +84,6 @@
   padding: 16px 0 20px;
   border-top: 1px solid var(--gray-200);
   color: var(--gray-700);
-}
-
-.portfolio-credit {
-  display: inline-block;
-  margin-top: 6px;
-  text-decoration: underline;
 }
 
 @media (max-width: 600px) {
